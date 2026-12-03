@@ -1,0 +1,9 @@
+# Không bao giờ đẩy thư mục tài liệu nặng (PDF, slide, video) lên GitHub
+PNT/
+ÔN TẬP NỘI TRÚ YDS/
+
+# File hệ thống & Obsidian cá nhân
+desktop.ini
+Thumbs.db
+__pycache__/
+.obsidian/

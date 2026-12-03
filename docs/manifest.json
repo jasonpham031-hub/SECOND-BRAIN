@@ -1,0 +1,9 @@
+{
+  "name": "MedBrain Y2022B — Tổ 4",
+  "short_name": "MedBrain",
+  "description": "Lịch học PNT Y5 (Y2022B - Tổ 4), Lịch thi HK1 và Lộ trình BSNT Hệ Ngoại YDS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0284c7"
+}
